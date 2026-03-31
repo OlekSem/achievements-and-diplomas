@@ -4,7 +4,7 @@ This repository showcases my academic achievements, olympiad awards, and coding 
 
 ---
 
-## 🏆 Olympiad Achievements
+## Olympiad Achievements
 
 ### 2024
 - **Volyn Regional Polish Language Olympiad, Ukraine** — First Place  
@@ -20,3 +20,6 @@ This repository showcases my academic achievements, olympiad awards, and coding 
 - *(Diplomas to be added upon completion)*
 
 > **Note:** All diplomas are included as PDF files in the `/Diplomas` folder. File names clearly indicate the competition, place, and year.
+
+## Additional Achievement
+- **IELTS Academic** — Band 8.5 *(certificate available upon request)*
